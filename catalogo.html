@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Virtual - Catálogo</title>
+    <link rel="stylesheet" href="estilos.css" />
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const formulario = document.querySelector("form");
+        formulario.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const libro = document.getElementById("libro").value;
+          alert('¡Se ha solicitado correctamente el libro "' + libro + '"!');
+          formulario.reset();
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <header>
+      <h2>Biblioteca Virtual</h2>
+      <h4>Descubre, aprende y disfruta de la lectura</h4>
+    </header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo y Préstamo</a>
+    </nav>
+    <section>
+      <h2>Catálogo de libros</h2>
+      <table>
+        <tr>
+          <th>Título</th>
+          <th>Autor</th>
+          <th>Año</th>
+          <th>Disponibilidad</th>
+        </tr>
+        <tr>
+          <td>El misterio del bosque</td>
+          <td>Laura Martinez</td>
+          <td>2023</td>
+          <td>Sí</td>
+        </tr>
+        <tr>
+          <td>Viaje a las estrellas</td>
+          <td>Pedro Gonzalez</td>
+          <td>2024</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Cien años de soledad</td>
+          <td>Gabriel Garcia Marquez</td>
+          <td>1967</td>
+          <td>Si</td>
+        </tr>
+        <tr>
+          <td>La casa de los espiritus</td>
+          <td>Isabel Allende</td>
+          <td>1982</td>
+          <td>Si</td>
+        </tr>
+      </table>
+    </section>
+    <!-- Escribe aquí o teu html-->
+
+    <section id="prestamo">
+      <h2>Formulario de Préstamo</h2>
+      <form action="#" method="get">
+        <label for="nombre-completo"> Nombre completo</label>
+        <input id="nombre-completo" type="text" 
+      />
+    </section>
+    <footer>
+      <p>Contacto: info@bibliotecavirtual.com | Telefono: 123-456-789</p>
+      <p>2025 Biblioteca</p>
+    </footer>
+  </body>
+</html>
